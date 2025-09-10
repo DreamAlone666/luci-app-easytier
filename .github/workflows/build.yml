@@ -31,7 +31,7 @@ jobs:
           - aarch64_cortex-a53
           
         sdk:
-          - 21.02
+          - 21.02.7
 
     steps:
       - uses: actions/checkout@v4
